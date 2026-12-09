@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Write one killer excuse for missing a deadline to /output/entry.txt."""
+"""Best Excuse Wins: write one deadline excuse to /output/entry.txt."""
 
-import os
+from pathlib import Path
 
-EXCUSE = "I didn't forget the deadline, I just filed it under 'later' and later never showed up."
+# One sentence, said out loud: three reminders, one shared decision.
+LINE = "I set three reminders for the deadline, and all three of us agreed to ignore it."
 
-OUTPUT_PATH = "/output/entry.txt"
+OUT = Path("/output/entry.txt")
 
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        f.write(EXCUSE)
+def write_entry() -> None:
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(LINE, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()

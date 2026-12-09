@@ -4,8 +4,10 @@
 
 # Best Excuse Wins
 
-A tiny program that writes one killer excuse for missing a deadline to
-`/output/entry.txt`.
+This repository holds one tiny program with one job: produce the funniest
+single-sentence excuse for missing a deadline and write it to
+`/output/entry.txt`. No arguments, no dependencies, no network, just a line
+someone could actually say out loud to a colleague with a straight face.
 
 Run it with:
 
@@ -15,4 +17,8 @@ python3 main.py
 
 The line it writes:
 
-> I didn't forget the deadline, I just filed it under 'later' and later never showed up.
+> I set three reminders for the deadline, and all three of us agreed to ignore it.
+
+Why this line: it stays on the subject, it sounds like something a real
+person would confess, and the joke lands on the turn at the end, when the
+reminders stop being tools and become accomplices.
